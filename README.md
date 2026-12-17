@@ -11,4 +11,7 @@ Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/hangore130
 
 ## Siteler
 - **GetAV** — https://getav.net
+- **SEXTB.NET** — https://sextb.net
 
+## Paketler
+- **gore**: getav, sextbnet
