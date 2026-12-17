@@ -10,5 +10,5 @@ Tek dokunuşla ekle: [cloudstreamrepo://raw.githubusercontent.com/hangore1304-sh
 Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/hangore1304-ship-it/pevek-eklentileri/builds/manifest.json`
 
 ## Siteler
-- **GetAV** — https://getav.cc
+- **GetAV** — https://getav.net
 

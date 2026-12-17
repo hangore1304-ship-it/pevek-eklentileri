@@ -7,7 +7,7 @@
     {
       "id": "getav",
       "name": "GetAV",
-      "description": "getav.cc — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+      "description": "getav.net — Pêvek ile üretildi · Pêvek ile yapılmıştır",
       "version": "28.0.1",
       "author": "hangore1304-ship-it",
       "supportedTypes": [
@@ -16,9 +16,9 @@
       ],
       "filename": "providers/getav.js",
       "enabled": true,
-      "logo": "https://www.google.com/s2/favicons?domain=getav.cc&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=getav.net&sz=128",
       "contentLanguage": [
-        "zh"
+        "tr"
       ],
       "formats": [
         "m3u8",
