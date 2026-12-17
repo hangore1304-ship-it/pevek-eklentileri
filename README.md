@@ -10,6 +10,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Nuvio
 - Ayarlar → Plugins → depo ekle: `https://raw.githubusercontent.com/hangore1304-ship-it/pevek-eklentileri/builds/manifest.json`
 
-## Siteler (1)
+## Siteler (2)
 - GetAV — https://getav.net
+- SEXTB.NET — https://sextb.net
 <!-- pevek:son -->
