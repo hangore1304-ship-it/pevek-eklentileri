@@ -1,1 +1,65 @@
-[]
+[
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=getav.net&sz=128",
+        "fileHash": "sha256-3e684aefd7959f3aaa0af26587c41d543e45a5d29b890551061d549f6c60a28e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/hangore1304-ship-it/pevek-eklentileri",
+        "fileSize": 331463,
+        "status": 1,
+        "language": "tr",
+        "authors": [
+            "hangore1304-ship-it"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "GetAV",
+        "description": "GetAV (getav.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/hangore1304-ship-it/pevek-eklentileri/builds/GetAV.cs3",
+        "name": "GetAV"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=getav.net&sz=128",
+        "fileHash": "sha256-f13ad037b390a2359b582621e7831bd8de064e5edc0d163a0a526a0c790f93b1",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/hangore1304-ship-it/pevek-eklentileri",
+        "fileSize": 332330,
+        "status": 1,
+        "language": "mul",
+        "authors": [
+            "hangore1304-ship-it"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "GorePaket",
+        "description": "2 siteli paket: GetAV, SEXTB.NET \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/hangore1304-ship-it/pevek-eklentileri/builds/GorePaket.cs3",
+        "name": "GorePaket"
+    },
+    {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=sextb.net&sz=128",
+        "fileHash": "sha256-d7fa048d7a9e182b84d24d28e86bbc8a002753ffc4f2d9e7284eec3292de969f",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/hangore1304-ship-it/pevek-eklentileri",
+        "fileSize": 331599,
+        "status": 1,
+        "language": "en",
+        "authors": [
+            "hangore1304-ship-it"
+        ],
+        "tvTypes": [
+            "Movie",
+            "TvSeries"
+        ],
+        "version": 28001,
+        "internalName": "SEXTBNET",
+        "description": "SEXTB.NET (sextb.net) \u2014 P\u00eavek ile \u00fcretildi \u00b7 P\u00eavek ile yap\u0131lm\u0131\u015ft\u0131r",
+        "url": "https://raw.githubusercontent.com/hangore1304-ship-it/pevek-eklentileri/builds/SEXTBNET.cs3",
+        "name": "SEXTBNET"
+    }
+]
