@@ -13,4 +13,7 @@ Bu depo **Pêvek** uygulamasıyla oluşturuldu. Tarifler `sites/` klasöründe; 
 ## Siteler (2)
 - GetAV — https://getav.net
 - SEXTB.NET — https://sextb.net
+
+## Paketler
+- gore: getav, sextbnet
 <!-- pevek:son -->
